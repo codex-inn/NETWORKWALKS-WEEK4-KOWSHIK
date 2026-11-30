@@ -1,0 +1,15 @@
+DNS lookup results for medirozahospital.com
+Resolver: 8.8.8.8
+Response status: NOERROR
+
+A record:
+medirozahospital.com. 14164 IN A 199.188.201.16
+
+MX records:
+medirozahospital.com. 14400 IN MX 5 mx1-hosting.jellyfish.systems.
+medirozahospital.com. 14400 IN MX 10 mx2-hosting.jellyfish.systems.
+medirozahospital.com. 14400 IN MX 20 mx3-hosting.jellyfish.systems.
+
+NS records:
+medirozahospital.com. 21600 IN NS dns1.namecheaphosting.com.
+medirozahospital.com. 21600 IN NS dns2.namecheaphosting.com.
