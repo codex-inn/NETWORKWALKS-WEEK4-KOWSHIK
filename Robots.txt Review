@@ -1,0 +1,13 @@
+### Robots.txt Review
+
+**URL:** https://medirozahospital.com/robots.txt  
+**HTTP Status:** 200 OK  
+**Web Server:** LiteSpeed
+
+The robots.txt file was successfully retrieved using a read-only HTTP GET request. It contains Disallow directives for `/patient/`, `/staff/`, and `/old/`, and references the site's sitemap.
+
+**Observation:** These paths are disclosed in the public robots.txt file. This does not establish that the paths are accessible or contain vulnerabilities.
+
+**Impact:** The file reveals names of potentially sensitive application areas to anyone viewing it.
+
+**Recommendation:** Do not rely on robots.txt to protect sensitive resources. Enforce authentication and authorization on restricted areas.
